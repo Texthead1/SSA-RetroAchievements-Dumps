@@ -3,7 +3,7 @@ A collection of dumps to aid with achievement hunting Skylanders Spyro's Adventu
 
 The RetroAchievements integration added to Dolphin allows community-created achievements to be unlocked in classic titles, which is done automatically via spoofing the RAM.
 
-For Skylanders Spyro's Adventure, a lot of the community-created achievements require making progress with certain characters. these include:
+For Skylanders Spyro's Adventure, a lot of the community-created achievements require making progress with certain characters. These include:
 - Beating a given level as a certain Skylander (commonly at Level 1 with zero upgrades)
 - Getting the Skylander to Level 10
 - Purchasing all upgrades on a Skylander
@@ -17,7 +17,7 @@ There are two directories in this repository:
 `.sky` files designed to make unlocking the per-Skylander "Reach Level 10" and "purchase all upgrades" achievements easy to obtain.
 
 ### Solo Mission Achievements Helper
-`.sky` files designed to make unlocking the achievements for beating certain chapters under the given criteria - under a specific time or beaten at Level 1 with zero upgrades.
+`.sky` files designed to make unlocking the achievements for beating certain chapters under the given criteria - under a specific time or beaten at Level 1 with zero upgrades - easy to obtain.
 
 ## Notes
 Further READMEs are in each of the directories listed. These will give more direct info on how to use.
